@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-brand-900: #092E38;
+  --color-brand-800: #0B3945;
+  --color-brand-700: #0F4C5C;
+  --color-brand-600: #156275;
+  --color-brand-100: #DCECEF;
+  --color-brand-50: #F0F7F9;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #F6F7F9;
+    color: #0F172A;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle custom scrollbars for wide data tables */
+.sesi-scroll::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+
+.sesi-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.sesi-scroll::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 3px;
+}
+
+.sesi-scroll::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}

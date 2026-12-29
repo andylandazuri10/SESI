@@ -1,0 +1,6 @@
+{
+  "name": "SESI – Sistema de Evaluación y Seguimiento Integral",
+  "description": "Plataforma web multiempresa para gestionar, evaluar y monitorear el desempeño laboral con modelo híbrido cuantitativo (60%) y cualitativo (40%).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
